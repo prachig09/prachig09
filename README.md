@@ -119,7 +119,7 @@ Input > Fetch daily_quote
 >**System Output** `[Streaming Daily Inspiration...]`
 >
 > <!-- DAILY_QUOTE:START -->
-> > "If you can see it, you can be it."
-> > — *Anita Borg*
+> > "That brain of mine is something more than merely mortal; as time will show."
+> > — *Ada Lovelace*
 <!-- DAILY_QUOTE:END -->
 ---
