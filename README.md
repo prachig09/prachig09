@@ -119,7 +119,7 @@ Input > Fetch daily_quote
 >**System Output** `[Streaming Daily Inspiration...]`
 >
 > <!-- DAILY_QUOTE:START -->
-> > "If you can see it, you can be it."
-> > — *Anita Borg*
+> > "Technology should be an equalizer, enabling everyone to participate fully in society."
+> > — *Barbara Liskov*
 <!-- DAILY_QUOTE:END -->
 ---
