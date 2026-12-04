@@ -119,7 +119,7 @@ Input > Fetch daily_quote
 >**System Output** `[Streaming Daily Inspiration...]`
 >
 > <!-- DAILY_QUOTE:START -->
-> > "Technology should be an equalizer, enabling everyone to participate fully in society."
-> > — *Barbara Liskov*
+> > "The most dangerous phrase in the language is, "We've always done it this way.""
+> > — *Grace Hopper*
 <!-- DAILY_QUOTE:END -->
 ---
