@@ -119,7 +119,7 @@ Input > Fetch daily_quote
 >**System Output** `[Streaming Daily Inspiration...]`
 >
 > <!-- DAILY_QUOTE:START -->
-> > "The most dangerous phrase in the language is, "We've always done it this way.""
-> > — *Grace Hopper*
+> > "Coding is the language of the future, and every girl should learn it."
+> > — *Reshma Saujani*
 <!-- DAILY_QUOTE:END -->
 ---
