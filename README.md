@@ -119,7 +119,7 @@ Input > Fetch daily_quote
 >**System Output** `[Streaming Daily Inspiration...]`
 >
 > <!-- DAILY_QUOTE:START -->
-> > "If you think technology will solve your problems, you don't understand the problems and you don't understand the technology."
-> > — *Radia Perlman*
+> > "Data is not neutral. Algorithms are not neutral. They reflect the biases of their creators."
+> > — *Joy Buolamwini*
 <!-- DAILY_QUOTE:END -->
 ---
