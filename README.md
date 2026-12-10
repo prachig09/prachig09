@@ -119,7 +119,7 @@ Input > Fetch daily_quote
 >**System Output** `[Streaming Daily Inspiration...]`
 >
 > <!-- DAILY_QUOTE:START -->
-> > "The most dangerous phrase in the language is, "We've always done it this way.""
-> > — *Grace Hopper*
+> > "Data is not neutral. Algorithms are not neutral. They reflect the biases of their creators."
+> > — *Joy Buolamwini*
 <!-- DAILY_QUOTE:END -->
 ---
