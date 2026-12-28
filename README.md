@@ -119,7 +119,7 @@ Input > Fetch daily_quote
 >**System Output** `[Streaming Daily Inspiration...]`
 >
 > <!-- DAILY_QUOTE:START -->
-> > "The most dangerous phrase in the language is, "We've always done it this way.""
-> > — *Grace Hopper*
+> > "AI will change the world, but it won't change what makes us human."
+> > — *Fei-Fei Li*
 <!-- DAILY_QUOTE:END -->
 ---
