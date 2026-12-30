@@ -119,7 +119,7 @@ Input > Fetch daily_quote
 >**System Output** `[Streaming Daily Inspiration...]`
 >
 > <!-- DAILY_QUOTE:START -->
-> > "If you can see it, you can be it."
-> > — *Anita Borg*
+> > "Coding is the language of the future, and every girl should learn it."
+> > — *Reshma Saujani*
 <!-- DAILY_QUOTE:END -->
 ---
